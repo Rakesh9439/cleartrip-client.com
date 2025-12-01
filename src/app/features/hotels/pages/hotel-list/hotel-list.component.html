@@ -1,0 +1,492 @@
+
+
+<app-header></app-header>
+<app-navbar></app-navbar>
+
+
+<div class="hotel-theme-bg py-5">
+  <!-- PLACE YOUR HOTEL SECTION HERE -->
+  
+<div class="container hotel-container my-4">
+
+  <!-- TITLE -->
+  <h2 class="fw-bold mb-1 text-white">Season’s best fares on Hotels</h2>
+  <p class="text-light mb-4">
+    25 - 60% Off | 5-star hotels starting from ₹3499
+  </p>
+
+  <!-- MAIN WHITE BOX -->
+  <div class="hotel-box glass-box p-4">
+
+    <!-- LOCATION INPUT -->
+    <div class="hotel-input mb-4 d-flex align-items-center justify-content-between flex-wrap">
+      <div class="d-flex align-items-center gap-2 flex-grow-1">
+        <i class="bi bi-geo-alt fs-5 text-muted"></i>
+
+        <input type="text"
+               class="location-input flex-grow-1"
+               placeholder="Search city, area, or hotel"
+               value="Goa">
+      </div>
+
+      <i class="bi bi-x-lg text-secondary cursor-pointer ms-2"></i>
+    </div>
+
+    <!-- CHECK-IN | CHECK-OUT | ROOMS -->
+    <div class="row g-3">
+      <div class="col-12 col-md-4">
+        <div class="hotel-input same-line-box">
+          <i class="bi bi-calendar"></i>
+          <input type="date" class="date-input">
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="hotel-input same-line-box">
+          <i class="bi bi-calendar"></i>
+          <input type="date" class="date-input">
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="hotel-input same-line-box dropdown">
+          <div class="d-flex align-items-center gap-2 dropdown-toggle w-100"
+               data-bs-toggle="dropdown" style="cursor:pointer;">
+            <i class="bi bi-person"></i>
+            <span class="fw-semibold">1 Room, 2 Adults</span>
+          </div>
+
+          <div class="dropdown-menu p-3 shadow-lg" style="width:230px;">
+            <label class="fw-semibold mb-1">Rooms</label>
+            <select class="form-select mb-3">
+              <option>1 Room</option>
+              <option>2 Rooms</option>
+              <option>3 Rooms</option>
+            </select>
+
+            <label class="fw-semibold mb-1">Adults</label>
+            <select class="form-select mb-3">
+              <option>1 Adult</option>
+              <option selected>2 Adults</option>
+              <option>3 Adults</option>
+            </select>
+
+            <button class="btn btn-orange w-100">Apply</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEARCH BUTTON -->
+    <div class="mt-4">
+      <button class="btn btn-orange px-5 py-3 rounded-4 w-100 w-md-auto">
+        Search hotels
+      </button>
+    </div>
+
+  </div>
+</div>
+
+</div>
+
+
+
+
+<!-- card section -->
+
+
+    <!-- 🔵 DEALS SECTION -->
+<div class="container my-4">
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="deal-card position-relative">
+        <a routerLink="/listhotel">
+          <img src="assets/images/star1.jpg" class="deal-img" alt="deal">
+        </a>
+
+        <div class="deal-text">
+          <h5 class="fw-bold mb-1">5 Star Hotels</h5>
+          <p class="mb-1">Starting at ₹3499</p>
+          <span class="badge-blackfriday">BLACK FRIDAY Holiday Sale</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="deal-card position-relative">
+        <img src="assets/images/star2.jpg" class="deal-img" alt="deal">
+
+        <div class="deal-text">
+          <h5 class="fw-bold mb-1">Year-end special</h5>
+          <p class="mb-1">25–60% off on stays</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="deal-card position-relative">
+        <img src="assets/images/star3.png" class="deal-img" alt="deal">
+
+        <div class="deal-text">
+          <h6 class="fw-bold">BRAND OF THE DAY</h6>
+          <p class="fw-bold mb-1">Min. 60% Off</p>
+          <p class="mb-0">on Treebo hotels</p>
+
+          <!-- <img src="assets/images/treebo.png" class="treebo-logo mt-2" width="130"> -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+<!-- list of card -->
+
+
+<div class="container my-5">
+  <h3 class="fw-bold mb-4">Popular destinations</h3>
+
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="destination-card">
+        <img src="assets/images/manali2.jpg" class="dest-img">
+        <div class="dest-overlay">
+          <h5>Manali</h5>
+          <p>676 Properties</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="destination-card">
+        <img src="assets/images/goa2.jpg" class="dest-img">
+        <div class="dest-overlay">
+          <h5>Goa</h5>
+          <p>4010 Properties</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="destination-card">
+        <img src="assets/images/bangalore.jpg" class="dest-img">
+        <div class="dest-overlay">
+          <h5>Bangalore</h5>
+          <p>3162 Properties</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="destination-card">
+        <img src="assets/images/jaipur.jpg" class="dest-img">
+        <div class="dest-overlay">
+          <h5>Jaipur</h5>
+          <p>2061 Properties</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="destination-card">
+        <img src="assets/images/pattaya.jpg" class="dest-img">
+        <div class="dest-overlay">
+          <h5>Pattaya</h5>
+          <p>1329 Properties</p>
+        </div>
+      </div>
+    </div>
+
+
+
+     <!-- CARD 6 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="destination-card">
+        <img src="assets/images/pattaya.jpg" class="dest-img">
+        <div class="dest-overlay">
+          <h5>Pattaya</h5>
+          <p>1329 Properties</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+<!-- 🔵 TOP HOTELS SECTION -->
+<div class="container my-5">
+  <h3 class="fw-bold mb-4">Top hotels with great deals</h3>
+
+  <div class="row g-4">
+
+    <!-- HOTEL CARD TEMPLATE -->
+    <!-- 1 -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/cocoon.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">Cocoon Hotel</h6>
+        <p class="text-muted small mb-1">Pune</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/ghaziabad.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">Country Inn & Suites</h6>
+        <p class="text-muted small mb-1">Ghaziabad</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/udaipur.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">Radisson Blu Udaipur</h6>
+        <p class="text-muted small mb-1">Udaipur</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/lonavala.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">Aamby Valley City</h6>
+        <p class="text-muted small mb-1">Lonavala</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/chennai.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">The Pride Hotel City</h6>
+        <p class="text-muted small mb-1">Chennai</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/kolkata.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">The Park Kolkata</h6>
+        <p class="text-muted small mb-1">Kolkata</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 FIXED missing closing tag -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/coorg.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">Purple Palms Resort</h6>
+        <p class="text-muted small mb-1">Coorg</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/goa.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">Golden Tulip Goa</h6>
+        <p class="text-muted small mb-1">Goa</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="col-12 col-md-6 col-lg-4 d-flex align-items-start hotel-item">
+      <img src="assets/hotels/mumbai.jpg" class="hotel-deal-img">
+      <div class="ms-3">
+        <h6 class="fw-bold mb-1">Ramada Plaza by Wyndham</h6>
+        <p class="text-muted small mb-1">Mumbai</p>
+
+        <div class="rating-icons">
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+   <!-- 🌄 Trending Getaways -->
+<div class="container my-5 trending-section">
+
+  <h4 class="fw-bold mb-3">Trending getaways!</h4>
+
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-12 col-md-4">
+      <div class="tg-card shadow-sm rounded-4 p-2">
+
+        <div class="row g-2">
+
+          <!-- Left big image -->
+          <div class="col-6">
+            <img src="assets/hotels/goa2.jpg"
+                 class="tg-img-main rounded-4">
+          </div>
+
+          <!-- Right column (two images) -->
+          <div class="col-6 d-flex flex-column gap-2">
+            <img src="assets/hotels/goa3.jpg" class="tg-img-sub rounded-4">
+            <img src="assets/hotels/goa4.jpg" class="tg-img-sub rounded-4">
+          </div>
+
+        </div>
+
+        <div class="mt-3">
+          <h6 class="fw-semibold mb-1">Hill view hotels in Manali</h6>
+          <p class="text-muted small m-0">1198 properties available</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-12 col-md-4">
+      <div class="tg-card shadow-sm rounded-4 p-2">
+
+        <div class="row g-2">
+
+          <div class="col-6">
+            <img src="assets/hotels/ooty1.jpg" class="tg-img-main rounded-4">
+          </div>
+
+          <div class="col-6 d-flex flex-column gap-2">
+            <img src="assets/hotels/ooty2.jpg" class="tg-img-sub rounded-4">
+            <img src="assets/hotels/ooty3.jpg" class="tg-img-sub rounded-4">
+          </div>
+
+        </div>
+
+        <div class="mt-3">
+          <h6 class="fw-semibold mb-1">Couple friendly hotels in Ooty</h6>
+          <p class="text-muted small m-0">530 properties available</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-12 col-md-4">
+      <div class="tg-card shadow-sm rounded-4 p-2">
+
+        <div class="row g-2">
+
+          <div class="col-6">
+            <img src="assets/hotels/hill1.jpg" class="tg-img-main rounded-4">
+          </div>
+
+          <div class="col-6 d-flex flex-column gap-2">
+            <img src="assets/hotels/hill2.jpg" class="tg-img-sub rounded-4">
+            <img src="assets/hotels/hill3.jpg" class="tg-img-sub rounded-4">
+          </div>
+
+        </div>
+
+        <div class="mt-3">
+          <h6 class="fw-semibold mb-1">Hill view hotels in Mussoorie</h6>
+          <p class="text-muted small m-0">890 properties available</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<app-footer></app-footer>
